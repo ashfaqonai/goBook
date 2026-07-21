@@ -1,7 +1,5 @@
 # Chapter 3 — Workable Go code
 
-Code extracted and completed from `2728_03_reviewed_KB.docx` so every major snippet compiles and runs.
-
 ## Layout
 
 | Path | Chapter topic |
@@ -41,6 +39,6 @@ go run ./cmd/worker
 
 ## Notes
 
-- Snippets in the Word file were often split by track-changes; glue types and package wiring were added so examples are runnable.
+- Glue types and package wiring were added so chapter snippets are runnable.
 - Postgres (`lib/pq`) and RabbitMQ (`amqp`) are shown as patterns; defaults use in-memory/stub equivalents so nothing external is required.
-- `ProductRepository.GetAll` keeps the chapter’s `QueryContext` / `Scan` SQL exactly for when you point `database.Connect` at a real DB.
+- `ProductRepository.GetAll` keeps the chapter's `QueryContext` / `Scan` SQL exactly for when you point `database.Connect` at a real DB.
