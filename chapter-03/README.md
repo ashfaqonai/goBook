@@ -14,6 +14,8 @@ Code extracted and completed from `2728_03_reviewed_KB.docx` so every major snip
 
 ## Run
 
+From this `chapter-03/` directory:
+
 ```powershell
 # Unit tests + benchmarks (examples)
 cd examples
