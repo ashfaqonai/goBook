@@ -1,6 +1,6 @@
 # Chapter 3 — Workable Go code
 
-Code extracted and completed from `2728_03_reviewed_KB.docx` so every major snippet compiles and runs.
+
 
 ## Layout
 
